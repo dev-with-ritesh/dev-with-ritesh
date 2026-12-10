@@ -1,10 +1,9 @@
 # 👨‍💻 Ritesh Mondal
 
-### Student | Frontend Developer | Web Designer
+### Student | Tech Explorer
 
 <p>
-  Passionate about creating modern, responsive, and user-friendly websites.
-  Currently learning new technologies every day and building projects to improve my skills.
+  Hi! I'm a student passionate about technology, programming, and robotics. I love building creative projects, exploring new ideas, and learning something new every day. 🚀
 </p>
 
 <p>
@@ -28,6 +27,16 @@
 
 ---
 
+## 🐍 Contribution Snake
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/dev-with-ritesh/dev-with-ritesh/output/github-snake-light.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/dev-with-ritesh/dev-with-ritesh/output/github-snake-dark.svg" />
+  <img alt="GitHub Snake" src="https://raw.githubusercontent.com/dev-with-ritesh/dev-with-ritesh/output/github-snake-light.svg" />
+</picture>
+
+---
+
 ## 🛠 Tech Stack
 
 ### Frontend
@@ -44,16 +53,6 @@
 <p>
   <img src="https://skillicons.dev/icons?i=git,github,vscode" />
 </p>
-
----
-
-## 🐍 Contribution Snake
-
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/dev-with-ritesh/dev-with-ritesh/output/github-snake-light.svg" />
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/dev-with-ritesh/dev-with-ritesh/output/github-snake-dark.svg" />
-  <img alt="GitHub Snake" src="https://raw.githubusercontent.com/dev-with-ritesh/dev-with-ritesh/output/github-snake-light.svg" />
-</picture>
 
 ---
 
