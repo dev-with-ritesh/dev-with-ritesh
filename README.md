@@ -8,7 +8,7 @@
 
 <p>
   🌐 <strong>Portfolio:</strong>
-  <a href="https://dev-with-ritesh.github.io/portfolio">Ritesh Mondal - Portfolio</a>
+  <a href="https://dev-with-ritesh.github.io/portfolio">Ritesh Mondal | Portfolio</a>
 </p>
 
 <p>
